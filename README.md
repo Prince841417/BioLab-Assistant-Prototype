@@ -28,3 +28,11 @@ This is a front-end demonstration only. It does not send data to BioLab.run, an 
 - `DESIGN_NOTES.md` — three design decisions and limitations.
 - `RECORDING_SCRIPT.md` — suggested one-minute walkthrough.
 - `AI_DISCLOSURE.txt` — transparent AI assistance disclosure template.
+1. GitHub repository
+https://github.com/Prince841417/BioLab-Assistant-Prototype
+
+2. Live website
+https://prince841417.github.io/BioLab-Assistant-Prototype/
+
+3. Design notes
+https://github.com/Prince841417/BioLab-Assistant-Prototype/blob/main/DESIGN_NOTES.md
