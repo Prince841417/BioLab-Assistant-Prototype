@@ -1,0 +1,3 @@
+AI assistance disclosure
+
+ChatGPT was used to help plan the interface, draft and refine portions of the HTML, CSS, JavaScript, README, and design notes. I reviewed the implementation and am responsible for testing it and understanding the submitted work. The prototype does not use a live AI model or transmit user data.
